@@ -1,6 +1,3 @@
-# Proyecto 1 - Sistema experto (CLIPSPY)
-
-Tema: Priorizacion de tickets de soporte TI.
 
 ## Requisitos
 - Python 3.10+
